@@ -1,4 +1,4 @@
-Methods, Properties, functions APIs of MERN
+Methods, Properties, functions APIs of MERN Stack
 
 They are generally called methods, functions, properties, and APIs — depending on what you're looking at.
 
