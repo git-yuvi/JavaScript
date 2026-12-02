@@ -1,4 +1,4 @@
-//JavaScript RegEx (Regular Expressions)
+//JavaScript RegEx (Regular Expressions) 
 <!DOCTYPE html>
 <html>
 <body>
